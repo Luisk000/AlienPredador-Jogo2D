@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Inicio.unity
+    guid: 84c532cc7af9f0049b1b588a7fd71d9e
+  - enabled: 1
+    path: Assets/Scenes/Fase 1.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Fase 2.unity
+    guid: b517f20e28438ea4985d40d763278955
+  - enabled: 1
+    path: Assets/Scenes/Vitoria.unity
+    guid: 52c862809099d8a458d3dd0b7de38a60
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 693366336fc775a4e84f232c3c036c33
+  - enabled: 1
+    path: Assets/Scenes/Creditos.unity
+    guid: 185fd9eb17df97847a1d4c1c0f2d0d48
+  - enabled: 1
+    path: Assets/Scenes/Cutscene Scene.unity
+    guid: aaaa6b9712076ec4d8befd36be3b7848
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
